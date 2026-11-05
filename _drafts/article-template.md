@@ -23,6 +23,24 @@ Describe the hardware, software, data, and method. Include commands or code when
 
 Show what happened. Include measurements, screenshots, or examples rather than only impressions.
 
+<!--
+IMAGES (delete this comment block before publishing)
+
+1. Image stored in this repo (recommended):
+   - Put the file in assets/images/, e.g. assets/images/benchmark.png
+   - Reference it with a path starting with "/":
+       ![Benchmark chart](/assets/images/benchmark.png)
+
+2. Image from another website:
+       ![Benchmark chart](https://example.com/chart.png)
+
+3. Image with a fixed width:
+       <img src="/assets/images/benchmark.png" alt="Benchmark chart" width="600">
+
+Always fill in the text inside [...] (alt text). Keep files small (< 500 KB, .webp/.jpg).
+Commit the image file together with the post.
+-->
+
 ## What I learned
 
 Summarize what worked, what failed, and what you would try next.
