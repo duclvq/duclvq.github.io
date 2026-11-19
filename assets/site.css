@@ -390,6 +390,10 @@ a { color: inherit; }
 .prose td { padding: 12px; border-bottom: 1px solid var(--ring); text-align: left; }
 .prose hr { margin: 3em 0; border: 0; box-shadow: 0 1px 0 var(--ring); }
 
+.comments {
+  margin-top: 48px;
+}
+
 .article-footer {
   display: flex;
   justify-content: space-between;

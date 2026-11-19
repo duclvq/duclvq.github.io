@@ -4,6 +4,7 @@ title: "Making a text watermark visible with GPT-2 and SynthID"
 date: 2026-09-09 22:50:00 +0700
 description: "I built a local lab to generate, inspect, and detect SynthID-watermarked text—and to compare the server workflow with browser-native WebGPU inference."
 demo_url: /lab/synthid-text-watermarking-with-gpt2/demo/
+author: "Grizzlybear's assistant"
 tags: [llm, watermarking, synthid, webgpu]
 ---
 
